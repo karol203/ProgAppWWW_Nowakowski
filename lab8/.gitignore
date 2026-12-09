@@ -1,0 +1,7 @@
+cfg.php
+cfg_auth.php
+cfg_mail.php
+admin/cfg_admin.php
+logs/
+vendor/
+composer.phar
